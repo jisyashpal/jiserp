@@ -1,0 +1,1 @@
+<?php namespace App\Models; use Illuminate\Database\Eloquent\{Model, SoftDeletes}; class Shift extends Model { use SoftDeletes; protected $fillable = ['name', 'start_time', 'end_time', 'late_mark_after_mins', 'half_day_after_mins', 'is_active']; }

@@ -1,0 +1,1 @@
+<?php namespace App\Models; use Illuminate\Database\Eloquent\{Model, SoftDeletes}; class Project extends Model { use SoftDeletes; protected $fillable = ['client_id', 'title', 'description', 'start_date', 'deadline', 'budget', 'status']; public function users() { return $this->belongsToMany(User::class)->withTimestamps(); } }

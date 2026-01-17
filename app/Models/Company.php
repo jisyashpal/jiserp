@@ -1,0 +1,1 @@
+<?php namespace App\Models; use Illuminate\Database\Eloquent\{Model, SoftDeletes}; class Company extends Model { use SoftDeletes; protected $fillable = ['name', 'logo', 'address', 'email', 'phone', 'gst_number', 'is_active']; }

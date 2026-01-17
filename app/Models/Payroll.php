@@ -1,0 +1,1 @@
+<?php namespace App\Models; use Illuminate\Database\Eloquent\Model; class Payroll extends Model { protected $fillable = ['user_id', 'month', 'year', 'working_days', 'present_days', 'gross_salary', 'total_deductions', 'net_salary', 'status', 'paid_at']; protected $casts = ['paid_at' => 'datetime']; public function user() { return $this->belongsTo(User::class); } }

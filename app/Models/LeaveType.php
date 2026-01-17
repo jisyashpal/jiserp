@@ -1,0 +1,1 @@
+<?php namespace App\Models; use Illuminate\Database\Eloquent\{Model, SoftDeletes}; class LeaveType extends Model { use SoftDeletes; protected $fillable = ['name', 'yearly_quota', 'carry_forward', 'max_carry_forward', 'applicable_to', 'is_paid', 'is_active']; }

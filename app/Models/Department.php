@@ -1,0 +1,1 @@
+<?php namespace App\Models; use Illuminate\Database\Eloquent\{Model, SoftDeletes}; class Department extends Model { use SoftDeletes; protected $fillable = ['branch_id', 'name', 'head_user_id', 'is_active']; public function branch() { return $this->belongsTo(Branch::class); } }
